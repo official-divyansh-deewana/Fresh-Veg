@@ -1,0 +1,6 @@
+{
+  "name": "Fresh Veg",
+  "description": "Premium modern responsive vegetable and fruit ordering website with Indian organic market style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
